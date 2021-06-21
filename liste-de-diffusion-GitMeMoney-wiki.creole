@@ -1,0 +1,14 @@
+liste de diffusion pour Acceptation des parties prenantes :
+Agence   Partie intéressée    Support Lecture Validation et commentaire
+
+Direction 
+Parties prenantes
+Rédacteurs internes
+Membre interne cryptographie
+Head product manager           Natalia
+Product owner                  Jason
+Software Team Leader           Nicolas
+Product Manager Team           Jimmy Leard
+Software Architecture Team     Claire 
+Gestion de projet Agile         Cyril CAVÉ
+
