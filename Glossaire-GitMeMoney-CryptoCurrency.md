@@ -18,7 +18,7 @@ https://fr.wikipedia.org/wiki/Preuve_d%27enjeu
 Science du secret; chiffrement de données
 
 ## Minage
-Mineur : machine particpant à la vérification des transactions de manière décentralisé
+Mineur : machine particpant à la vérification des transactions de manière décentralisée
 
 ## Preuve de travail
 information mise à jour sur le registre de base de donnée tel que le mineur a éffectué le travail par résolution de probleme mathématique
